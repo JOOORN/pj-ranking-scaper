@@ -1,6 +1,6 @@
 # Description
 This is a scraper for pj-ranking.de, which allows to summarize all entries there are for one specific city.
-The main focus for this project was to find out, which facility offers studientage. Therefore we look at all entries without filtering, to see whether that might have changed over time.
+The main focus for this project was to find out, which facilites offer Studientage. Therefore we look at all entries without filtering, to see whether that might have changed over time.
 
 # Usage
 ```
@@ -19,3 +19,9 @@ python3 scraper.py https://www.pj-ranking.de/review/read/?fachrichtung=0&uni_cit
 ![scraper result](./result.png?raw=true "scraper result")
 
 # How to install
+- Download this repo as a zip or clone it using git
+- Install python from the official Website: https://www.python.org/downloads/
+- Install requirements:
+```
+pip install aiohttp beautifulsoup4
+```
