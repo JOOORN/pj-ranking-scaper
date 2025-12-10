@@ -16,6 +16,6 @@ python3 scraper.py https://www.pj-ranking.de/review/read/?fachrichtung=0&uni_cit
 ```
 
 # Result
-![Alt text](./result.jpg?raw=true "scraper result")
+![scraper result](./result.png?raw=true "scraper result")
 
 # How to install
